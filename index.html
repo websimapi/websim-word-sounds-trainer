@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Word Sounds Trainer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Import map for CDN libraries -->
+    <script type="importmap">
+    {
+      "imports": {
+        "dayjs": "https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js",
+        "mitt": "https://cdn.jsdelivr.net/npm/mitt@3.0.1/dist/mitt.mjs"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Word Sounds Trainer</h1>
+      <div class="controls">
+        <label>
+          Voice:
+          <select id="voiceSelect" aria-label="TTS Voice"></select>
+        </label>
+        <label>
+          Rate:
+          <input id="rate" type="range" min="0.5" max="1.5" step="0.05" value="1" />
+          <span id="rateVal">1.00</span>
+        </label>
+        <label>
+          Pitch:
+          <input id="pitch" type="range" min="0" max="2" step="0.05" value="1" />
+          <span id="pitchVal">1.00</span>
+        </label>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="searchbar">
+          <input id="search" type="search" placeholder="Search sound or example..." />
+          <button id="clearSearch" title="Clear search">×</button>
+        </div>
+
+        <div class="filters">
+          <label>
+            Sort:
+            <select id="sortSelect">
+              <option value="alpha">A → Z</option>
+              <option value="progress">Least learned</option>
+              <option value="recent">Needs review</option>
+            </select>
+          </label>
+          <label class="toggle">
+            <input id="onlyPractice" type="checkbox" />
+            Only practice list
+          </label>
+        </div>
+
+        <ul id="soundList" class="sound-list" aria-label="Sound parts list">
+          ...list populated by app...
+        </ul>
+      </aside>
+
+      <section class="practice">
+        <div class="card current">
+          <div class="card-head">
+            <div class="chip" id="currentLevel">Lvl 0</div>
+            <h2 id="currentLabel">Select a sound to begin</h2>
+          </div>
+
+          <div class="examples">
+            <h3>Example words</h3>
+            <div id="examplesWrap" class="examples-wrap"></div>
+          </div>
+
+          <div class="tts-controls">
+            <button id="speakSound" class="btn primary" disabled>Play sound</button>
+            <button id="speakExample" class="btn" disabled>Play example</button>
+          </div>
+
+          <div class="practice-steps">
+            <ol>
+              <li>Listen to the sound and an example word.</li>
+              <li>Press “Hold to record” and say the example.</li>
+              <li>Mark correct if it matched, or try again.</li>
+            </ol>
+          </div>
+
+          <div class="recorder">
+            <button id="holdRecord" class="btn record" disabled>
+              Hold to record
+            </button>
+            <div class="rec-status">
+              <span id="recState">Speech recognition not started</span>
+              <div id="recognizedText" class="rec-text"></div>
+            </div>
+          </div>
+
+          <div class="result-actions">
+            <button id="markCorrect" class="btn success" disabled>✓ I said it right</button>
+            <button id="markWrong" class="btn danger" disabled">✗ I need practice</button>
+            <button id="skip" class="btn" disabled>Skip</button>
+            <button id="addToPractice" class="btn outline" disabled>Add to practice list</button>
+          </div>
+
+          <div class="progress">
+            <div>Streak: <span id="streakVal">0</span></div>
+            <div>Correct: <span id="correctVal">0</span> / <span id="attemptsVal">0</span></div>
+            <div>Accuracy: <span id="accuracyVal">0%</span></div>
+            <div>Last: <span id="lastReviewedVal">—</span></div>
+          </div>
+        </div>
+
+        <div class="queue">
+          <h3>Practice queue</h3>
+          <div id="queueWrap" class="queue-wrap"></div>
+          <button id="autoSession" class="btn">Start 10-question session</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div id="statusLine">Loading sounds...</div>
+      <div class="compat">
+        Tip: Works best in Chrome or Edge for speech recognition.
+      </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+

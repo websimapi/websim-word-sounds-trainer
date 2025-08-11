@@ -1,0 +1,97 @@
+[
+  { "id": "ill", "label": "ill", "examples": ["ill", "chill", "bill", "quill"] },
+  { "id": "ug", "label": "ug", "examples": ["bug", "hug", "mug", "rug"] },
+  { "id": "ell", "label": "ell", "examples": ["bell", "sell", "smell", "yell"] },
+  { "id": "ick", "label": "ick", "examples": ["pick", "stick", "brick", "slick"] },
+  { "id": "ock", "label": "ock", "examples": ["rock", "clock", "sock", "block"] },
+
+  { "id": "y", "label": "y", "note": "yam, my, baby, gym", "examples": ["yam", "my", "baby", "gym"] },
+
+  { "id": "th_voiceless", "group": "th", "label": "th", "note": "as in throw", "examples": ["throw", "think", "thick", "thorn"] },
+  { "id": "th_voiced", "group": "th", "label": "th", "note": "as in the", "examples": ["the", "those", "feather", "breathe"] },
+
+  { "id": "sh", "label": "sh", "examples": ["ship", "brush", "shape", "push"] },
+  { "id": "ch", "label": "ch", "note": "chin, school, chef", "examples": ["chin", "school", "chef", "watch"] },
+
+  { "id": "ck", "label": "ck", "examples": ["back", "duck", "sick", "rock"] },
+  { "id": "ng", "label": "ng", "examples": ["sing", "ring", "long", "song"] },
+
+  { "id": "ay", "label": "ay", "examples": ["day", "play", "tray", "clay"] },
+  { "id": "ar", "label": "ar", "examples": ["car", "star", "farm", "hard"] },
+  { "id": "ee", "label": "ee", "examples": ["see", "tree", "green", "seed"] },
+  { "id": "wh", "label": "wh", "examples": ["when", "which", "whale", "whip"] },
+  { "id": "nk", "label": "nk", "examples": ["bank", "think", "thank", "junk"] },
+  { "id": "qu", "label": "qu", "examples": ["quick", "queen", "quiz", "quiet"] },
+  { "id": "er", "label": "er", "examples": ["her", "term", "fern", "seller"] },
+  { "id": "aw", "label": "aw", "examples": ["saw", "claw", "draw", "straw"] },
+  { "id": "or", "label": "or", "note": "horn, work", "examples": ["horn", "fork", "corn", "work"] },
+
+  { "id": "ed_three", "label": "ed", "note": "added, flowed, dipped", "examples": ["added", "flowed", "dipped"] },
+
+  { "id": "oy", "label": "oy", "examples": ["boy", "toy", "joy", "annoy"] },
+  { "id": "oi", "label": "oi", "examples": ["coin", "join", "boil", "voice"] },
+  { "id": "ow_two", "label": "ow", "note": "how, low", "examples": ["how", "cow", "now", "low", "snow", "blow"] },
+
+  { "id": "ou_three", "label": "ou", "note": "house, soul, youth", "examples": ["house", "mouse", "soul", "shoulder", "youth", "coupon"] },
+
+  { "id": "ai", "label": "ai", "examples": ["rain", "train", "snail", "paint"] },
+  { "id": "au", "label": "au", "examples": ["haul", "cause", "fault", "autumn"] },
+
+  { "id": "ir", "label": "ir", "examples": ["bird", "stir", "shirt", "first"] },
+  { "id": "ur", "label": "ur", "examples": ["turn", "burn", "nurse", "hurt"] },
+
+  { "id": "ink", "label": "ink", "examples": ["pink", "sink", "wink", "think"] },
+  { "id": "ing", "label": "ing", "examples": ["sing", "ringing", "bringing", "flying"] },
+  { "id": "ank", "label": "ank", "examples": ["bank", "thank", "blank", "crank"] },
+
+  { "id": "all", "label": "all", "examples": ["ball", "call", "small", "tall"] },
+  { "id": "est", "label": "est", "examples": ["best", "nest", "rest", "chest"] },
+  { "id": "ent", "label": "ent", "examples": ["rent", "went", "bent", "tent"] },
+
+  { "id": "igh", "label": "igh", "examples": ["high", "sigh", "light", "night"] },
+  { "id": "ight", "label": "ight", "examples": ["light", "night", "fight", "bright"] },
+
+  { "id": "oo", "label": "oo", "examples": ["book", "look", "moon", "spoon"] },
+  { "id": "oa", "label": "oa", "examples": ["boat", "goat", "road", "coast"] },
+  { "id": "ea_three", "label": "ea", "note": "clean, head, steak", "examples": ["clean", "head", "steak", "bread", "meat"] },
+
+  { "id": "tch", "label": "tch", "examples": ["catch", "match", "witch", "batch"] },
+  { "id": "dge", "label": "dge", "examples": ["bridge", "edge", "badge", "fudge"] },
+
+  { "id": "ew_two", "label": "ew", "note": "grew, few", "examples": ["grew", "few", "stew", "chew"] },
+
+  { "id": "wr", "label": "wr", "examples": ["write", "wrong", "wrist", "wreck"] },
+  { "id": "kn", "label": "kn", "examples": ["knee", "know", "knife", "knock"] },
+
+  { "id": "eigh", "label": "eigh", "examples": ["eight", "weigh", "neighbor", "sleigh"] },
+  { "id": "oe", "label": "oe", "examples": ["toe", "foe", "doe", "oboe"] },
+
+  { "id": "ti", "label": "ti", "examples": ["nation", "portion", "patient", "motion"] },
+  { "id": "ey_two", "label": "ey", "note": "key, they", "examples": ["key", "they", "valley", "grey"] },
+
+  { "id": "ear_two", "label": "ear", "note": "early, hear", "examples": ["early", "hear", "bear", "pear", "earth"] },
+
+  { "id": "ui", "label": "ui", "examples": ["fruit", "suit", "build", "quit"] },
+  { "id": "ie_two", "label": "ie", "note": "grief, pie", "examples": ["grief", "brief", "pie", "tie"] },
+
+  { "id": "ph", "label": "ph", "examples": ["phone", "graph", "elephant", "photo"] },
+
+  { "id": "ough_many", "label": "ough", "note": "though, through, tough, cough, bought, bough", "examples": ["though", "through", "tough", "cough", "bought", "bough"] },
+
+  { "id": "gn", "label": "gn", "examples": ["sign", "gnome", "reign", "design"] },
+  { "id": "augh", "label": "augh", "examples": ["laugh", "daughter", "caught", "draught"] },
+
+  { "id": "ei_two", "label": "ei", "note": "vein, receipt", "examples": ["vein", "rein", "receipt", "receive"] },
+
+  { "id": "si_two", "label": "si", "note": "mission, vision", "examples": ["mission", "vision", "fission", "division"] },
+
+  { "id": "mb", "label": "mb", "examples": ["lamb", "comb", "climb", "thumb"] },
+
+  { "id": "our_two", "label": "our", "note": "your, hour", "examples": ["your", "hour", "flour", "sour"] },
+
+  { "id": "ci", "label": "ci", "examples": ["special", "ancient", "delicious", "precious"] },
+
+  { "id": "a_three", "label": "a", "note": "as, able, father", "examples": ["as", "able", "father", "agent"] },
+  { "id": "e_two", "label": "e", "note": "edge, even", "examples": ["edge", "even", "event", "theme"] }
+]
+
