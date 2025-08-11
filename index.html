@@ -10,7 +10,8 @@
     <script type="importmap">
     {
       "imports": {
-        "dayjs": "https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js",
+        "dayjs": "https://cdn.jsdelivr.net/npm/dayjs@1.11.13/+esm",
+        "dayjs/plugin/relativeTime": "https://cdn.jsdelivr.net/npm/dayjs@1.11.13/plugin/relativeTime.js",
         "mitt": "https://cdn.jsdelivr.net/npm/mitt@3.0.1/dist/mitt.mjs"
       }
     }
@@ -101,7 +102,7 @@
 
           <div class="result-actions">
             <button id="markCorrect" class="btn success" disabled>✓ I said it right</button>
-            <button id="markWrong" class="btn danger" disabled">✗ I need practice</button>
+            <button id="markWrong" class="btn danger" disabled>✗ I need practice</button>
             <button id="skip" class="btn" disabled>Skip</button>
             <button id="addToPractice" class="btn outline" disabled>Add to practice list</button>
           </div>
@@ -133,4 +134,3 @@
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
-

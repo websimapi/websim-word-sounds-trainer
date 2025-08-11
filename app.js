@@ -1,5 +1,8 @@
 import dayjs from "dayjs";
+import relativeTime from "dayjs/plugin/relativeTime";
 import mitt from "mitt";
+
+dayjs.extend(relativeTime);
 
 // Simple state and events
 const bus = mitt();
@@ -213,7 +216,7 @@ function updatePracticeCard() {
   els.correctVal.textContent = p.correct || 0;
   els.attemptsVal.textContent = p.attempts || 0;
   els.accuracyVal.textContent = `${accuracy(p)}%`;
-  els.lastReviewedVal.textContent = p.lastReviewed ? dayjs(p.lastReviewed).fromNow?.() || p.lastReviewed : "—";
+  els.lastReviewedVal.textContent = p.lastReviewed ? dayjs(p.lastReviewed).fromNow() : "—";
 
   els.addToPractice.textContent = practiceSet.has(s.id) ? "Remove from practice list" : "Add to practice list";
   els.recState.textContent = recAvailable() ? "Hold the button and speak" : "Speech recognition not available";
@@ -459,4 +462,3 @@ function applySettingsToUI() {
   wire();
   await initData();
 })();
-
